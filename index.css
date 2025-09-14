@@ -1,0 +1,34 @@
+.line {
+    width: 100%;
+    height: 5px;
+    background-color: black;
+}
+
+.france {
+    width: 100%;
+    height: 500px;
+    background: linear-gradient(90deg, blue 0% 33% , white 33% 66%, red 66% 100%);
+}
+
+.italy {
+    width: 100%;
+    height: 500px;
+    background: linear-gradient(90deg, green 0% 33%, white 33% 66%, red 66% 100%);
+}
+
+.germany {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(180deg, black 0% 33%, red 33% 66%, yellow 66% 100%);
+}
+
+.russia {
+    width: 100%;
+    height: 500px;
+    background: linear-gradient(180deg, white 0% 33%, blue 33% 66%, red 66% 100%);
+}
+.ukraina{
+width: 100%;
+height: 500px; ;
+background:linear-gradient(180deg, blue 0% 50%, yellow 0% 50%) ;
+}
